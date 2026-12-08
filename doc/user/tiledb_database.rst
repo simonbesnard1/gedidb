@@ -275,6 +275,10 @@ The database includes a wide range of variables, covering spatial coordinates, e
    the Release 3 recipe. The V2 flags ``quality_flag``, ``l2a_quality_flag``, ``l2b_quality_flag``, ``l2_quality_flag``,
    ``l4_quality_flag`` and ``wsci_quality_flag`` are not in V3.
 
+   During ingestion, V3 shots were filtered with ``l2a_quality_flag_rel3`` instead of ``quality_flag``; all other
+   filters are the same as for V2. V003 marks some complete granules as degraded (``degrade_flag`` ending in 5), mostly
+   in 2024 and 2025, so some orbits present in V2 are absent from V3. See :ref:`fundamentals-filters`.
+
 
 Profile variables
 ~~~~~~~~~~~~~~~~~

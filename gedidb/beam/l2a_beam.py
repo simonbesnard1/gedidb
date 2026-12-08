@@ -36,8 +36,8 @@ class L2ABeam(beam_handler):
         super().__init__(granule, beam, field_mapping)
 
         self._filtered_index: Optional[np.ndarray] = None  # Cache for filtered indices
-        # V003 keeps a root "quality_flag", but it only flags invalid waveforms;
-        # the L2A quality flag is l2a_quality_flag_rel3.
+        # V003 has no root "quality_flag" (only rx_assess/quality_flag, which
+        # flags invalid waveforms); its L2A quality flag is l2a_quality_flag_rel3.
         quality_flag = next(
             (
                 path
